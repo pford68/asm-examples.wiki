@@ -2,6 +2,7 @@
 ### IllegalArgumentException in ClassReader
 
 It occurred in the following code:
+
 ``java
         InputStream in = AsmHelloWorld.class.getResourceAsStream("/java/lang/StringBuilder.class");
         ClassReader classReader = new ClassReader(in);
