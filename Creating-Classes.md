@@ -1,4 +1,4 @@
-The fundamental principle of creating a class is to use an object of ClassWriter, which is a ClassVisitor, and then call different visit methods in it in proper order.  In the code shown below, we create one property and three methods.
+The fundamental principle of creating a class is to use an instance of ClassWriter, which is a ClassVisitor, and then call different visit methods in it in proper order.  In the code shown below, we create one property and three methods.
 
 ```java
 package com.macedon.asm;
