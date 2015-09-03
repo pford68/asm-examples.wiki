@@ -2,7 +2,7 @@ This example is a combination of reading and creating a class. In this case we s
 After running the program, a new version of ClassModificationDemo will be created in the out directory with proper package structure. Now we can run the ClassModificationDemo class from out directory and see the result. It will print which method is invoked when.
 
 ```java
-package com.geekyarticles.asm;
+package com.macedon.asm;
 
 import java.io.DataOutputStream;
 import java.io.File;
@@ -64,7 +64,7 @@ public class ClassModifierDemo {
     }
 
     public static void main(String[] args) throws IOException {
-        InputStream in=ASMHelloWorld.class.getResourceAsStream("/com/geekyarticles/asm/ClassModificationDemo.class");
+        InputStream in=ASMHelloWorld.class.getResourceAsStream("/com/macedon/asm/ClassModificationDemo.class");
         ClassReader classReader=new ClassReader(in);
         ClassWriter cw=new ClassWriter(ClassWriter.COMPUTE_MAXS);
         
@@ -73,7 +73,7 @@ public class ClassModifierDemo {
         classReader.accept(mcw, 0);
         
         //Write the output to a class file
-        File outputDir=new File("out/com/geekyarticles/asm");
+        File outputDir=new File("out/com/macedon/asm");
         outputDir.mkdirs();
         DataOutputStream dout=new DataOutputStream(new FileOutputStream(new File(outputDir,"ClassModificationDemo.class")));
         dout.write(cw.toByteArray());
